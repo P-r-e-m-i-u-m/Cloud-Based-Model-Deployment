@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cloud-Based Model Deployment</title>
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body class="bg-slate-950 text-slate-100 antialiased">
+
+<!-- Header -->
+<header class="sticky top-0 z-50 border-b border-slate-800 bg-slate-950/90 backdrop-blur">
+  <div class="max-w-7xl mx-auto px-4 py-4 flex items-center justify-between">
+    <div>
+      <p class="text-xs uppercase tracking-widest text-sky-400">AI Infrastructure</p>
+      <h1 class="text-lg md:text-2xl font-semibold">Cloud-Based Model Deployment</h1>
+      <p class="text-xs text-slate-400">Deploys AI models on cloud platforms with accessible APIs for real-time inference</p>
+    </div>
+    <nav class="hidden md:flex gap-6 text-sm text-slate-300">
+      <a href="#overview" class="hover:text-white">Overview</a>
+      <a href="#features" class="hover:text-white">Features</a>
+      <a href="#architecture" class="hover:text-white">Architecture</a>
+      <a href="#workflow" class="hover:text-white">Workflow</a>
+      <a href="#checklist" class="hover:text-white">Checklist</a>
+    </nav>
+  </div>
+</header>
+
+<!-- Hero -->
+<section class="max-w-7xl mx-auto px-4 py-16">
+  <div class="grid md:grid-cols-2 gap-10 items-center">
+    <div class="space-y-6">
+      <h2 class="text-3xl md:text-4xl font-bold leading-tight">Production Ready <span class="text-sky-400">AI Model Deployment</span></h2>
+      <p class="text-slate-300">This project demonstrates how machine learning and generative AI models can be deployed on cloud platforms with scalable, secure, and easy to use APIs for real-time inference.</p>
+      <div class="flex gap-4">
+        <a href="#overview" class="bg-sky-600 hover:bg-sky-700 px-6 py-3 rounded-lg font-medium">Explore Project</a>
+        <a href="#checklist" class="border border-slate-600 hover:border-slate-400 px-6 py-3 rounded-lg font-medium">Deployment Checklist</a>
+      </div>
+    </div>
+    <div class="rounded-xl border border-slate-800 bg-gradient-to-br from-slate-900 to-slate-950 p-6">
+      <ul class="space-y-3 text-sm text-slate-300">
+        <li><i class="fa-solid fa-cloud text-sky-400 mr-2"></i>Cloud hosted inference services</li>
+        <li><i class="fa-solid fa-bolt text-sky-400 mr-2"></i>Low latency real-time predictions</li>
+        <li><i class="fa-solid fa-code text-sky-400 mr-2"></i>REST based model APIs</li>
+        <li><i class="fa-solid fa-chart-line text-sky-400 mr-2"></i>Scalable and observable deployment</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- Overview -->
+<section id="overview" class="max-w-7xl mx-auto px-4 py-14 space-y-6">
+  <h2 class="text-2xl font-semibold">Project Overview</h2>
+  <p class="text-slate-300 max-w-3xl">Cloud-Based Model Deployment focuses on serving trained AI models through cloud infrastructure so applications can consume predictions in real time. The system is designed to be scalable, cost aware, and easy to integrate with web or mobile applications.</p>
+
+  <div class="grid md:grid-cols-3 gap-6">
+    <div class="border border-slate-800 rounded-lg p-4 bg-slate-950/70">
+      <h3 class="font-medium mb-2">Real-Time Inference</h3>
+      <p class="text-sm text-slate-300">APIs are optimized to respond quickly to prediction requests from client applications.</p>
+    </div>
+    <div class="border border-slate-800 rounded-lg p-4 bg-slate-950/70">
+      <h3 class="font-medium mb-2">Cloud Scalability</h3>
+      <p class="text-sm text-slate-300">Auto scaling ensures the service handles traffic spikes without manual intervention.</p>
+    </div>
+    <div class="border border-slate-800 rounded-lg p-4 bg-slate-950/70">
+      <h3 class="font-medium mb-2">API Accessibility</h3>
+      <p class="text-sm text-slate-300">Clean and versioned APIs make integration simple for frontend and backend systems.</p>
+    </div>
+  </div>
+</section>
+
+<!-- Features -->
+<section id="features" class="max-w-7xl mx-auto px-4 py-14 space-y-6">
+  <h2 class="text-2xl font-semibold">Core Features</h2>
+  <div class="grid md:grid-cols-2 gap-6">
+    <div class="border border-slate-800 rounded-lg p-5 bg-slate-950/70">
+      <h3 class="font-medium mb-2">Model Serving</h3>
+      <ul class="text-sm text-slate-300 list-disc list-inside space-y-1">
+        <li>Containerized model inference</li>
+        <li>Support for ML and GenAI models</li>
+        <li>Warm startup for reduced latency</li>
+      </ul>
+    </div>
+    <div class="border border-slate-800 rounded-lg p-5 bg-slate-950/70">
+      <h3 class="font-medium mb-2">API Layer</h3>
+      <ul class="text-sm text-slate-300 list-disc list-inside space-y-1">
+        <li>REST endpoints for predictions</li>
+        <li>JSON request and response format</li>
+        <li>Authentication and rate limiting</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- Architecture -->
+<section id="architecture" class="max-w-7xl mx-auto px-4 py-14 space-y-6">
+  <h2 class="text-2xl font-semibold">System Architecture</h2>
+  <div class="border border-slate-800 rounded-xl p-6 bg-slate-950/70">
+    <ol class="list-decimal list-inside text-sm text-slate-300 space-y-2">
+      <li>Client application sends inference request</li>
+      <li>API Gateway handles authentication and routing</li>
+      <li>Inference service loads model in memory</li>
+      <li>Model processes input and returns prediction</li>
+      <li>Metrics and logs are recorded for monitoring</li>
+    </ol>
+  </div>
+</section>
+
+<!-- Workflow -->
+<section id="workflow" class="max-w-7xl mx-auto px-4 py-14 space-y-6">
+  <h2 class="text-2xl font-semibold">Deployment Workflow</h2>
+  <div class="grid md:grid-cols-3 gap-6">
+    <div class="border border-slate-800 rounded-lg p-4 bg-slate-950/70">
+      <h3 class="font-medium mb-2">Build</h3>
+      <p class="text-sm text-slate-300">Train and package the model using a reproducible environment.</p>
+    </div>
+    <div class="border border-slate-800 rounded-lg p-4 bg-slate-950/70">
+      <h3 class="font-medium mb-2">Deploy</h3>
+      <p class="text-sm text-slate-300">Push the container to cloud infrastructure with autoscaling enabled.</p>
+    </div>
+    <div class="border border-slate-800 rounded-lg p-4 bg-slate-950/70">
+      <h3 class="font-medium mb-2">Serve</h3>
+      <p class="text-sm text-slate-300">Expose secure APIs for real-time predictions and monitoring.</p>
+    </div>
+  </div>
+</section>
+
+<!-- Checklist -->
+<section id="checklist" class="max-w-7xl mx-auto px-4 py-14 space-y-6">
+  <h2 class="text-2xl font-semibold">Deployment Checklist</h2>
+  <div class="grid md:grid-cols-2 gap-6">
+    <div class="border border-slate-800 rounded-lg p-5 bg-slate-950/70">
+      <h3 class="font-medium mb-2">Before Deployment</h3>
+      <ul class="text-sm text-slate-300 list-disc list-inside space-y-1">
+        <li>Define latency and availability goals</li>
+        <li>Select appropriate cloud service</li>
+        <li>Test model with sample requests</li>
+        <li>Secure API endpoints</li>
+      </ul>
+    </div>
+    <div class="border border-slate-800 rounded-lg p-5 bg-slate-950/70">
+      <h3 class="font-medium mb-2">After Deployment</h3>
+      <ul class="text-sm text-slate-300 list-disc list-inside space-y-1">
+        <li>Monitor response time and errors</li>
+        <li>Scale based on traffic</li>
+        <li>Optimize model and infrastructure</li>
+        <li>Plan version updates</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer class="border-t border-slate-800 py-8 mt-10">
+  <div class="max-w-7xl mx-auto px-4 text-center text-sm text-slate-400">
+    Cloud-Based Model Deployment | AI and GenAI Portfolio Project
+  </div>
+</footer>
+
+</body>
+</html>
